@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Análise de satélites</title>
+
+    <style>
+        
+        
+           body {
+    margin: 0;
+    min-height: 100vh;
+
+    background-image:
+        linear-gradient(
+            rgba(5, 12, 35, 0.7),
+            rgba(5, 12, 35, 0.7)
+        ),
+        url("https://muyinteresante.okdiario.com/wp-content/uploads/sites/5/2023/05/26/64708d0994a6c.jpeg");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+        h1{
+            color: rgb(3, 3, 81);
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            text-align: center;
+            margin: 0;
+        }
+        header{
+            background-color: rgb(61, 101, 173);
+            padding: 35px;
+            text-align: center;
+            border-bottom: 2px solid  #08152e ;
+   
+        }
+         p {
+    color: #112140;
+    font-size: 18px;
+        }
+        
+        a{
+            color: rgb(158, 151, 215);
+            text-decoration: none;
+            font-size: 18px;
+            margin: 20px;
+            padding: 10px;
+            flex-direction: column;
+        }
+        a:hover{
+            background-color: rgb(35, 72, 127);
+            border-radius: 8px;
+        }
+        .links{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0px;
+        }
+        .satelites{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 25px;
+            padding: 50px;
+        }
+        .satelites a{
+            text-decoration: none;
+            color: azure;
+        }
+        .card{
+            background-color: #284174;
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid #3282ff;
+             transition: 0.3s;
+              width: 500px;
+                max-width: 80vw;
+                
+        }
+        .card:hover{
+            transform: scale(1.05);
+            background-color: #375b9c;
+             box-shadow: 0 0 30px rgba(209, 213, 218, 0.8);
+        }
+        .card h2{
+            margin: 0;
+        }
+        .card p{
+             color: #a9c7ff;
+        }
+       @media (max-width: 600px) {
+       } 
+       footer{
+        text-align: center;
+        padding: 10px;
+         background-color: #071328;
+
+       }
+       footer p {
+    color: white;
+    font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+<h1> 🛰️|Monitoramento de Satélites </h1>   
+<p>Confira os Satélites e suas informações.</p>
+</header>
+
+<div class="satelites">
+ <a href="https://www.n2yo.com/satellite/?s=24871#results">
+        <div class="card">
+            <h2>Iridium 920 </h2>
+            <p>Consultar informações do satélite</p>
+        </div>
+
+ </a>
+     <a href=" https://www.n2yo.com/satellite/?s=64790#results">
+    <div class="card">
+       <h2>STARLINK-34629</h2>
+       <p>Consultar informações do satélite</p>
+       
+    </div>
+ </a>
+    <a href="https://www.n2yo.com/satellite/?s=59513#results" >
+        <div class="card">
+            <h2>STARLINK-31658</h2>
+            <p> Consultar informações do satélite</p>
+        </div>
+
+        
+    </a>
+
+    <a  href=" https://www.n2yo.com/satellite/?s=63005#results" >
+        <div class="card">
+            <h2>STARLINK-11448</h2>
+            <p>Confira as informações do satélite</p>
+        </div>
+
+    </a>
+ </div>
+
+   <a  href="https://www.n2yo.com/satellite/?s=59754#results" >
+        <div class="card">
+            <h2>STARLINK-11118</h2>
+            <p>Confira as informações do satélite</p>
+        </div>
+
+    </a>
+ </div>
+
+<footer>
+    <p>&copy; 2026 Rafaela. Todos os direitos reservados.</p>
+</footer>
+
+</body>
